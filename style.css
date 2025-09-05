@@ -1,0 +1,13 @@
+img{
+    width:400px;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+body{
+    text-align:left;
+    font-family:'Verdana';
+    background:rgb(160, 95, 149);
+    color: black;
+
+}
